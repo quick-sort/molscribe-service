@@ -1,0 +1,42 @@
+[tool.poetry]
+name = "mol-detect"
+version = "0.1.0"
+description = ""
+authors = ["Rui Zhou <rui.zhou@insilico.ai>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.12"
+transformers = "4.44.1"
+fastapi = "0.112.1"
+hypercorn = "0.17.3"
+uvicorn = "0.30.6"
+loguru = "^0.7.2"
+pypdfium2 = "4.30.0"
+pydantic-settings = "2.4.0"
+load-dotenv = "^0.1.0"
+pillow = "10.4.0"
+pydantic = "^2.8.2"
+pydantic-core = "^2.23.0"
+annotated-types = "^0.7.0"
+anyio = "^4.4.0"
+pandas = "^2.2.2"
+matplotlib = "^3.9.2"
+opencv-python-headless = "^4.10.0.84"
+pycocotools = "^2.0.8"
+huggingface-hub = "^0.24.6"
+torchvision = "0.16.2"
+tensorboardx = "^2.6.2.2"
+smilespe = "^0.0.3"
+rdkit = "^2024.3.5"
+albumentations = "1.1.0"
+timm = "0.4.12"
+easyocr = "^1.7.1"
+torch = "2.1.2"
+pyonmttok = "^1.37.1"
+opennmt-py = "2.2.0"
+python-multipart = "^0.0.9"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
